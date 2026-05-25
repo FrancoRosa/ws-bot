@@ -1,3 +1,9 @@
+allowBuilds:
+  '@ffmpeg-installer/linux-x64': true
+  baileys: true
+  esbuild: true
+  protobufjs: true
+  sharp: true
 onlyBuiltDependencies:
   - '@ffmpeg-installer/linux-x64'
   - baileys

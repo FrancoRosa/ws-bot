@@ -128,4 +128,4 @@ const flow = {
     answers: ["👉 Sí", "😕 No"],
   },
 };
-exports.flow = flow;
+ export default flow
